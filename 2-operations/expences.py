@@ -1,6 +1,6 @@
-food = int(input("Введите трату на еду: "))
-transport = int(input("Введите трату на транспорт: "))
-entertainment = int(input("Введите трату на развлечения: "))
+food = float(input("Введите трату на еду: "))
+transport = float(input("Введите трату на транспорт: "))
+entertainment = float(input("Введите трату на развлечения: "))
 
 summ = food + transport + entertainment
 average_value = summ / 3
